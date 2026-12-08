@@ -4,8 +4,8 @@
 import os
 
 ENTRY = (
-    "Our office printer only jams when the boss is watching, so I respect it: "
-    "it's the only coworker brave enough to stop working the second management shows up."
+    "Our office printer only jams when the boss is watching — finally, a coworker "
+    "with the courage to quit on the spot instead of pretending to work like the rest of us."
 )
 
 
